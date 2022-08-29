@@ -18,19 +18,24 @@
 * Logged in user can see other users comments on posts
 * Logged in user cannot see, edit, create or delete others' comments
 
-# Likes - Partial CRD
+# Post- Likes - Partial CRD
 
-* Logged in user can like posts and comments
+* Logged in user can like a post
 * Logged in user can delete their likes on posts 
 * Logged in user can see likes on posts 
 
-# Friends - Partial CRD
+# Comments- Likes - Partial CRD
 
+* Logged in user can like comments
+* Logged in user can delete their likes on comments 
+* Logged in user can see likes on comments 
+
+
+## Feature features:
+### Friends - Partial CRD
 * Logged in user can send a friend request to others
 * Logged in user can cancel a request sent to others
 * Logged in user can accept a request sent from others
 * Once accepted a logged in user can view friend's post.
-
-# Bonus feature:
-* Search 
-* Chatting 
+### Search 
+### Chatting 
