@@ -1,2 +1,2 @@
-Welcome to The MiniNote!
+Welcome to The MiniBook!
 
