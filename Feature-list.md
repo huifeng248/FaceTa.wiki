@@ -1,8 +1,8 @@
-# Demo User Login
+## Demo User Login
 
 * Guest Users have the ability to log in as a demo user to test site functionality
 
-# Posts - Full CRUD
+## Posts - Full CRUD
 
 * Logged in user can create posts
 * Logged in user can edit posts
@@ -10,7 +10,7 @@
 * Logged in user can see other users posts
 * Logged in user cannot see, edit, create or delete other's posts
 
-# Commenting on Post - Full CRUD
+## Commenting on Post - Full CRUD
 
 * Logged in user can create comments on posts
 * Logged in user can edit their comments on posts
@@ -18,13 +18,13 @@
 * Logged in user can see other users comments on posts
 * Logged in user cannot see, edit, create or delete others' comments
 
-# Post- Likes - Partial CRD
+## Post- Likes - Partial CRD
 
 * Logged in user can like a post
 * Logged in user can delete their likes on posts 
 * Logged in user can see likes on posts 
 
-# Comments- Likes - Partial CRD
+## Comments- Likes - Partial CRD
 
 * Logged in user can like comments
 * Logged in user can delete their likes on comments 
