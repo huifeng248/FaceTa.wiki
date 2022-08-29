@@ -1,10 +1,10 @@
-signup page
+## signup page
 ![image](https://user-images.githubusercontent.com/91226395/187313324-960db7f0-db4b-4ccd-8aad-e656b5140c73.png)
 
-login page
+## login page
 ![image](https://user-images.githubusercontent.com/91226395/187313379-69dfccd9-100a-445e-a021-8d094f7e5493.png)
 
-view post 
+## view post 
 ![image](https://user-images.githubusercontent.com/91226395/187313464-cce645e1-fdaa-4a52-895e-0cbe0626efe3.png)
 
 ## create post 
