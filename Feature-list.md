@@ -31,7 +31,7 @@
 * Logged in user can see likes on comments 
 
 
-## Feature features:
+## Future features:
 ### Friends - Partial CRD
 * Logged in user can send a friend request to others
 * Logged in user can cancel a request sent to others
