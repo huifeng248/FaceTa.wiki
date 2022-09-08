@@ -21,6 +21,22 @@ FaceTa is an online social media application inspired by FaceBook. The live side
 * [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50" />](#) HTML
 
 ## Feature list
+### Demo User Login
+* Guest Users have the ability to log in as a demo user to test site functionality
+
+### Posts - Full CRUD
+* Logged in user can create posts
+* Logged in user can edit posts
+* Logged in user can delete posts
+* Logged in user can see other users posts
+* Logged in user cannot see, edit, create or delete other's posts
+
+###Commenting on Post - Full CRUD
+* Logged in user can create comments on posts
+* Logged in user can edit their comments on posts
+* Logged in user can edit their comments
+* Logged in user can see other users comments on posts
+* Logged in user cannot see, edit, create or delete others' comments
 
 
 
